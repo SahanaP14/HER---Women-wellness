@@ -1,0 +1,2 @@
+﻿id,study_interval,is_weekend_x,day_in_study,lh,lh_surge,stress_self_report,resting_hr,hrv_rmssd_mean,hrv_rmssd_median,is_weekend_y,sleep_overall_score,sleep_duration_score,sleep_deep_minutes,sleep_resting_hr,sleep_restlessness,minutesasleep,efficiency,nightly_temperature,baseline_relative_nightly_standard_deviation,stress_score,height,weight
+2,2022,FALSE,5,19.5,1,4,59.19967461,49.89972277,48.61,FALSE,71,41,60,57,0.151635282,444,97,34.60970179,0.707493766,78,164.5,60.3
